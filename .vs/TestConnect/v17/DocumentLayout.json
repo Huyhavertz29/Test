@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|c:\\users\\huy\\onedrive\\desktop\\csharp\\testconnect\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|solutionrelative:models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\migrations\\202504140124337_remarkscolumnadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|solutionrelative:migrations\\202504140124337_remarkscolumnadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\migrations\\202504140056536_producttablecreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|solutionrelative:migrations\\202504140056536_producttablecreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|solutionrelative:migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4FDDAD03-F3CD-49BF-A692-5DD4F1D3DB69}|TestConnect.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "202504140124337_RemarksColumnadded.cs",
+              "DocumentMoniker": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Migrations\\202504140124337_RemarksColumnadded.cs",
+              "RelativeDocumentMoniker": "Migrations\\202504140124337_RemarksColumnadded.cs",
+              "ToolTip": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Migrations\\202504140124337_RemarksColumnadded.cs",
+              "RelativeToolTip": "Migrations\\202504140124337_RemarksColumnadded.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T01:24:39.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "202504140056536_ProductTableCreated.cs",
+              "DocumentMoniker": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Migrations\\202504140056536_ProductTableCreated.cs",
+              "RelativeDocumentMoniker": "Migrations\\202504140056536_ProductTableCreated.cs",
+              "ToolTip": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Migrations\\202504140056536_ProductTableCreated.cs",
+              "RelativeToolTip": "Migrations\\202504140056536_ProductTableCreated.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T00:56:56.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "Models\\Products.cs",
+              "ToolTip": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Models\\Products.cs",
+              "RelativeToolTip": "Models\\Products.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-13T07:41:06.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T00:55:50.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\HUY\\OneDrive\\Desktop\\CSharp\\TestConnect\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-13T07:54:33.575Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
